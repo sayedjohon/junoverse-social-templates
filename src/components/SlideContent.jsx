@@ -3,81 +3,51 @@ import { CheckCircle2 } from 'lucide-react';
 
 const SlideContent = () => {
   return (
-    <div className="w-full aspect-[1080/1350] @container bg-dark-bg relative overflow-hidden flex flex-col p-6 shadow-2xl mx-auto border border-neutral-800">
+    <div className="w-full aspect-square @container bg-dark-bg relative overflow-hidden flex flex-col p-[5cqw] shadow-2xl mx-auto border border-neutral-800">
 
-      {/* Background Elements */}
-      <div className="absolute inset-0 z-0 pointer-events-none">
-        <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2"></div>
-        <div className="absolute bottom-0 left-0 w-80 h-80 bg-white/5 rounded-full blur-[120px] translate-y-1/4 -translate-x-1/4"></div>
+      {/* Background Elements - Textured/Grainy */}
+      <div className="absolute inset-0 z-0 bg-neutral-900 overflow-hidden">
+        {/* Simulated grain */}
+        <div className="absolute inset-0 opacity-[0.15]"
+             style={{ backgroundImage: 'url("data:image/svg+xml,%3Csvg viewBox=\'0 0 200 200\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'noiseFilter\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.85\' numOctaves=\'3\' stitchTiles=\'stitch\'/%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23noiseFilter)\'/%3E%3C/svg%3E")' }}>
+        </div>
       </div>
 
-      <div className="relative z-10 flex-1 flex flex-col pb-4">
-        {/* Numbered Header */}
-        <div className="flex items-start mb-4 mt-2">
-          <div className="text-5xl font-black text-white/10 leading-none -ml-2 -mt-4 absolute z-0 select-none">
-            01
-          </div>
-          <div className="relative z-10 pl-5 border-l-4 border-white">
-            <h2 className="text-xl font-bold text-white tracking-tight leading-tight">
-              Mastering Prompts
-            </h2>
-            <p className="text-neutral-400 mt-1 text-sm font-medium tracking-wide">
-              The anatomy of a perfect query
-            </p>
-          </div>
+      <div className="relative z-10 flex-1 flex flex-col p-[2cqw] justify-center">
+        {/* Header */}
+        <div className="mb-[8cqw]">
+          <h2 className="text-[7cqw] font-archivo-black text-jv-red tracking-tighter uppercase leading-none drop-shadow-md">
+            2. VIRAL CONTENT BLUEPRINT
+          </h2>
         </div>
 
         {/* Content Box */}
-        <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-xl p-5 shadow-inner relative group hover:border-white/20 transition-colors duration-300">
-          <div className="absolute top-4 right-4 text-white/20 group-hover:text-white/40 transition-colors hidden sm:block">
-            <CheckCircle2 size={20} />
-          </div>
-
-          <h3 className="text-base font-semibold text-white mb-3">
-            The Context Method
+        <div className="flex-1 flex flex-col justify-center">
+          <h3 className="text-[4cqw] font-archivo-black text-white mb-[4cqw] uppercase tracking-wider drop-shadow-sm opacity-90">
+            PROMPT:
           </h3>
 
-          <div className="space-y-3 text-sm">
-            <p className="text-neutral-300 leading-snug font-medium">
-              Start by setting clear <span className="text-white font-bold bg-white/10 px-1 py-0.5 rounded">roles</span>. Context provides the scaffolding for relevant answers.
+          <div className="pl-[5cqw] border-l-[0.8cqw] border-jv-red">
+            <p className="text-[8cqw] text-white font-archivo-narrow font-bold leading-[1.15] tracking-tight drop-shadow-md">
+              "Create a controversial hook about <span className="text-jv-red underline decoration-[0.4cqw] underline-offset-[0.6cqw]">why 99% of creators fail</span> in their first year. Use short sentences."
             </p>
-
-            <div className="bg-dark-bg/80 border border-neutral-800 rounded-lg p-3 font-mono text-xs text-neutral-400">
-              <span className="text-white/60 block mb-1">// Example Prompt</span>
-              <span className="text-white">"Act as a senior engineer. Review the following code for security vulnerabilities..."</span>
-            </div>
-
-            <ul className="space-y-1.5 mt-3 text-xs sm:text-sm">
-              {[
-                'Define the persona',
-                'Specify output format',
-                'Provide constraints'
-              ].map((item, idx) => (
-                <li key={idx} className="flex items-center text-neutral-300">
-                  <div className="w-1 h-1 rounded-full bg-white mr-2"></div>
-                  {item}
-                </li>
-              ))}
-            </ul>
           </div>
         </div>
       </div>
 
       {/* Footer Branding */}
-      <div className="relative z-20 flex justify-between items-center w-full mt-auto border-t border-white/10 pt-4 bg-dark-bg">
-        <div className="flex items-center gap-2">
-          <div className="w-6 h-6 bg-white rounded-full flex items-center justify-center">
-            <span className="text-dark-bg font-bold text-[10px]">JV</span>
+      <div className="relative z-20 flex justify-between items-center w-full mt-auto pt-[3cqw] bg-transparent">
+        <div className="flex items-center gap-[2cqw]">
+          <div className="w-[7cqw] h-[7cqw] bg-neutral-800 rounded-full flex items-center justify-center border border-white/20 overflow-hidden">
+             {/* Small profile pic in footer */}
+             <div className="w-full h-full bg-white/10"></div>
           </div>
-          <span className="text-white font-semibold text-sm tracking-wide">JunoverseAI</span>
+          <span className="text-white font-bold text-[3.5cqw] tracking-wide uppercase drop-shadow-sm">@JunoverseAI</span>
         </div>
 
         {/* Progress Indicators */}
-        <div className="flex gap-1.5">
-          <div className="w-2 h-1 bg-white/30 rounded-full"></div>
-          <div className="w-6 h-1 bg-white rounded-full"></div>
-          <div className="w-2 h-1 bg-white/30 rounded-full"></div>
-          <div className="w-2 h-1 bg-white/30 rounded-full"></div>
+        <div className="flex text-white font-archivo-black text-[5cqw] tracking-tighter opacity-80 select-none drop-shadow-sm">
+          &gt;&gt;&gt;
         </div>
       </div>
     </div>

@@ -7,12 +7,16 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        inter: ['Inter', 'sans-serif'],
+        'archivo-narrow': ['"Archivo Narrow"', 'sans-serif'],
+        'archivo-black': ['"Archivo Black"', 'sans-serif'],
       },
       colors: {
         'dark-bg': '#121212',
+        'jv-red': '#FF0000',
       }
     },
   },
-  plugins: [],
+  plugins: [
+    require('@tailwindcss/container-queries'),
+  ],
 }

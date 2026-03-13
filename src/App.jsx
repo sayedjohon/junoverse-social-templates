@@ -5,7 +5,7 @@ import SlideCTA from './components/SlideCTA';
 
 function App() {
   return (
-    <div className="min-h-screen bg-[#0A0A0A] p-8 font-inter">
+    <div className="min-h-screen bg-[#0A0A0A] p-8 font-archivo-narrow">
 
       <div className="max-w-6xl mx-auto space-y-12">
 
