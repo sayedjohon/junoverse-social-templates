@@ -1,0 +1,3 @@
+## 2026-04-05 - Custom Visual Progress Indicators Require ARIA Roles
+**Learning:** Custom UI elements like visual progress indicators (made of `div`s) are completely invisible to screen readers unless explicitly marked. A row of styled `div`s representing steps conveys no meaning to assistive technology.
+**Action:** When implementing custom visual progress bars or step indicators, always use `role="progressbar"`, alongside `aria-valuenow`, `aria-valuemin`, and `aria-valuemax` on the parent container. Additionally, hide the individual visual dot/bar elements from screen readers using `aria-hidden="true"` to prevent redundant or confusing announcements.
