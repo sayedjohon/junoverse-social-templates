@@ -1,0 +1,3 @@
+## 2024-05-24 - Interactive Previews and Decorative Images in Instagram Carousels
+**Learning:** Found a pattern where elements designed purely for visual preview (like the CTA Keyword Box) look interactive but lack functional accessibility (`role`, `tabIndex`, keyboard support, screen reader feedback). Also, full-slide background images used for aesthetic purposes need to be explicitly hidden from screen readers using `alt=""` and `aria-hidden="true"` rather than generic text like "Background".
+**Action:** When building visual templates or "preview" components, explicitly map interactive-looking UI to actual accessible elements (e.g., click-to-copy buttons), and rigorously apply `aria-hidden` and empty `alt` attributes to purely decorative background visuals.
