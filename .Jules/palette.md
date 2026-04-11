@@ -1,0 +1,3 @@
+## 2024-05-14 - Interactive Keyword Component Enhancement
+**Learning:** Found an opportunity to improve the CTA slide's interaction by making the "Keyword Box" an accessible, functional button that copies the keyword to the user's clipboard upon click, providing immediate visual and accessibility feedback. The previous component was a simple div with a hover scale but no functional utility.
+**Action:** Transformed the `div` wrapper for the keyword into a `button` element with proper `onClick` handling (`navigator.clipboard.writeText`), dynamic `aria-label` for screen readers, keyboard focus styling (`focus-visible:ring-8`), and a temporary visual "Copied!" confirmation using a state variable.
