@@ -1,0 +1,1 @@
+## 2024-04-17 - [Add ARIA roles to Progress Indicator]\n**Learning:** The progress indicator component lacked ARIA roles, making it inaccessible to screen readers. \n**Action:** Added `role="progressbar"`, `aria-label`, `aria-valuenow`, `aria-valuemin`, and `aria-valuemax` to the container, and `aria-hidden="true"` to the visual dots.
