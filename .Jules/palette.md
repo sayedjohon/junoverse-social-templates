@@ -1,0 +1,3 @@
+## 2024-04-27 - [Carousel Progress Indicator ARIA Roles]
+**Learning:** Decorative progress indicator dots (empty divs) can be confusing for screen readers. A wrapper with `role="progressbar"` and `aria-valuenow` provides the semantic meaning, while `aria-hidden="true"` on the dots prevents noisy readouts.
+**Action:** Always wrap visual progress indicators (like dots or chevrons) with a proper progressbar role container and hide the purely visual decorative child elements from screen readers.
