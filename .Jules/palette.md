@@ -1,0 +1,3 @@
+## 2024-05-02 - Accessible Progress Indicators in Visual Templates
+**Learning:** Visual-only progress indicators (like dots or bars for carousel slides) are completely invisible to screen readers, leaving users unaware of their position in a sequence. Adding proper ARIA roles (`role="progressbar"`) and attributes (`aria-valuenow`, `aria-label`) to the container, while hiding the decorative individual elements (`aria-hidden="true"`), bridges this gap effectively without altering the visual design.
+**Action:** Always wrap visual-only sequence indicators in an accessible container with `role="progressbar"` or a live region, and hide the decorative children from assistive technologies.
