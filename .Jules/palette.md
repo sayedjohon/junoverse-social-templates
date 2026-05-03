@@ -1,0 +1,3 @@
+## 2024-05-14 - Static Image Template Accessibility Constraints
+**Learning:** When building web-based previewers for static image exports (like Instagram Carousels), we must suppress interactive web states (like `cursor-pointer`, `hover`) because they misrepresent the final static output. However, we must retain full ARIA semantics (`main`, `section`, `aria-labelledby`, hidden decorative elements) to ensure the previewer tool itself remains accessible to developers and designers reviewing the templates.
+**Action:** Always verify that interactive classes are removed from static mockups, while ensuring underlying HTML semantics and ARIA tags are correctly implemented for structural accessibility.
