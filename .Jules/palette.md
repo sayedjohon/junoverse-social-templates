@@ -1,0 +1,3 @@
+## 2024-03-24 - Progress Indicator Accessibility
+**Learning:** Static carousel template previews (like Instagram Carousels) often represent visual progress indicators via styled elements that lack semantic meaning. Even if the output is ultimately a static image, the web preview tool used by designers and developers must maintain structural accessibility. Progress indicators should always use `role="progressbar"` and relevant `aria-value*` attributes to communicate their state to screen readers during the preview process.
+**Action:** When implementing custom visual progress indicators, ensure the container has `role="progressbar"`, `aria-valuenow`, `aria-valuemin`, and `aria-valuemax` attributes to accurately reflect the progress state.
