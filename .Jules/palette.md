@@ -1,0 +1,3 @@
+## 2024-05-05 - Progress Indicator Accessibility
+**Learning:** Found that custom div-based progress indicators (like the slide progress bar in the carousel template) lack semantic meaning for screen readers, which makes the position within the carousel opaque during developer review.
+**Action:** Always add `role="progressbar"`, `aria-valuenow`, `aria-valuemin`, `aria-valuemax`, and `aria-label` to custom progress indicators to ensure they convey their state correctly, even when they visually look like a series of dots or bars. Hide the decorative visual elements from screen readers with `aria-hidden="true"`.
