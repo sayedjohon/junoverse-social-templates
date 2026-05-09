@@ -1,0 +1,3 @@
+## 2025-05-09 - [Added ARIA semantics to Progress Indicator]
+**Learning:** Custom UI elements like "dots" for progress bars are treated as decorative visual noise by default, but completely ignored as a functional component by screen readers.
+**Action:** When implementing a visually custom progress indicator, always add `role="progressbar"`, `aria-valuenow`, `aria-valuemin`, `aria-valuemax`, and an `aria-label` to the container, and use `aria-hidden="true"` on the decorative inner components (dots/dashes) to ensure screen readers announce the semantic progress while suppressing visual noise.
