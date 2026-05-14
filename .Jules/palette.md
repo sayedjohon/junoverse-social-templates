@@ -1,0 +1,3 @@
+## 2026-05-14 - [Static Image Template Accessibility]
+**Learning:** When building components meant to be exported as static images (like Instagram Carousels), we should not add interactive elements (like hover states or buttons). However, we STILL need to provide structural ARIA semantics (like progressbars and headings) so that the developer review and testing environments remain accessible to screen readers, even if those semantics don't translate to the final static export.
+**Action:** Always add ARIA attributes for structural elements like progress indicators, even in static template generators.
