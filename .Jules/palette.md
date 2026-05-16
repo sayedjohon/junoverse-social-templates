@@ -1,0 +1,3 @@
+## 2024-05-16 - Add ARIA semantics to static template previewers
+**Learning:** When working on static image template previewers like Instagram Carousels, interactive features should not be added within the slide content, as they will not exist in the final exported image. However, maintaining ARIA semantics for structural accessibility (like adding `role="progressbar"`, `aria-valuenow`, etc. to a visual progress indicator) is important for developer review and semantic HTML, even if the final output is an image.
+**Action:** Always ensure structural accessibility and ARIA semantics are maintained for UI components, even when they are part of a preview for a static export, as it improves the developer experience and code quality.
