@@ -1,0 +1,3 @@
+## 2024-05-18 - ARIA Semantics for Static Templates
+**Learning:** Even though elements like progress indicators might only be used for rendering static images (e.g. Instagram Carousels) where interaction and screen readers don't apply, it's critical to maintain proper ARIA semantics (like `role="progressbar"`, `aria-valuenow`, `aria-valuemin`, `aria-valuemax`). This is essential during the developer review phase because it conveys the component's structural and semantic purpose to other developers reading the code or interacting with the template previewer.
+**Action:** Always add appropriate ARIA attributes to structural and informational UI components, regardless of whether the final output format supports accessibility features.
