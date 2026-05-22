@@ -1,0 +1,3 @@
+## 2024-05-22 - ARIA Progress Bar for Carousel Previews
+**Learning:** Carousel templates used in static image generation tools still require structural ARIA semantics for accessibility during the developer review and configuration phase. A div styled as a progress bar without ARIA attributes is completely invisible to screen readers, meaning visually impaired developers or content creators reviewing the layout wouldn't understand the carousel position.
+**Action:** Always add `role="progressbar"`, `aria-label`, `aria-valuenow`, `aria-valuemin`, and `aria-valuemax` to custom progress indicators.
