@@ -1,0 +1,3 @@
+## 2025-05-23 - ARIA Semantics in Static Image Previews
+**Learning:** When building tools to generate static images (like an Instagram Carousel previewer), accessibility must still be maintained in the preview UI. Even though the final exported image won't have interactive web features, adding ARIA roles (like 'progressbar' for slide indicators) ensures the DOM remains structurally accessible for developers reviewing or navigating the generator itself.
+**Action:** Always include semantic HTML and ARIA attributes (e.g., `role="progressbar"`, `aria-valuenow`, `aria-hidden` for decorative bits) in UI components, even if the primary goal is visual rasterization.
