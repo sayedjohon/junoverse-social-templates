@@ -1,0 +1,3 @@
+## 2025-03-05 - Add ARIA progressbar semantics to Carousel Preview
+**Learning:** Adding ARIA roles such as `role="progressbar"` to components like carousel slide previews that might not natively expose their structural purpose improves developer experience and screen reader parsing during static preview rendering.
+**Action:** Add appropriate ARIA structural semantics (roles, aria-label, bounds, and aria-hidden for decorative elements) to purely visual progress indicators in static template previewers.
