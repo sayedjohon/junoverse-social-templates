@@ -1,0 +1,3 @@
+## 2024-06-03 - [Semantic Structure in Static Previews]
+**Learning:** Even though the Instagram Carousel components are designed to generate static images without web interactivity (like hover states or copy buttons), it's crucial to maintain ARIA semantics (like `role="progressbar"`) for structural accessibility during developer review and preview.
+**Action:** Always add semantic structural ARIA attributes to structural and informational UI components (e.g., progress indicators) in static generators, ensuring developers and designers using screen readers can still understand the layout structure and state.
