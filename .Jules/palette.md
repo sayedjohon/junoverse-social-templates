@@ -1,0 +1,3 @@
+## 2025-06-07 - Maintain ARIA Semantics in Static Previews
+**Learning:** For static image template previewers (like this Instagram Carousel generator), while interactive web features (like hover states) within the slide content are unnecessary since they won't exist in the final exported image, maintaining ARIA semantics (like `role="progressbar"`, `aria-valuenow`, etc.) is critical for structural accessibility during developer review and usage.
+**Action:** Always add appropriate ARIA attributes to structural elements (like progress indicators) in previewer interfaces to ensure the tool itself remains accessible, even if the final output is a static image.
