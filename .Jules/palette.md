@@ -1,0 +1,3 @@
+## 2024-06-09 - [Progress Indicator Semantics for Static Templates]
+**Learning:** Even when a UI component (like a carousel progress indicator) is primarily meant to be exported as a static image, maintaining ARIA semantics (like `role="progressbar"`, `aria-valuenow`, etc.) within the React code is critical. It ensures that any developers reviewing or previewing the template with assistive technologies can correctly identify and understand the structural components of the design.
+**Action:** Always apply standard ARIA roles and properties to structural UI elements in template previewers, treating them with the same accessibility standards as live, interactive web components.
