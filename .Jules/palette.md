@@ -1,0 +1,3 @@
+## 2024-06-13 - [ARIA semantics for custom visual progress indicators]
+**Learning:** Custom visual progress indicators made of decorative div elements (like step dots/bars) lack structural accessibility meaning for developer review or any assistive technologies that might parse the DOM.
+**Action:** Always wrap the decorative elements in a container with `role="progressbar"`, `aria-valuenow`, `aria-valuemin`, `aria-valuemax`, and `aria-label`, and ensure the internal decorative elements have `aria-hidden="true"`.
